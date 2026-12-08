@@ -24,8 +24,8 @@
 ```python
 class ManojDas:
     name       = "Manoj Das"
-    degree     = "B.Tech — 3rd Year"
-    role       = "Data Analyst & ML Engineer"
+    degree     = "B.Tech — Final Year"
+    role       = "Data Analyst/science & ML Engineer"
     location   = "Bengaluru, India 🇮🇳"
 
     skills = {
