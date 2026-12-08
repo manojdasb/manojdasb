@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manoj%20Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manoj-das-4a3706299/)
 [![Instagram](https://img.shields.io/badge/Instagram-@manojdas__techmaverick-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/manojdas_techmaverick/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-a78bfa?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-manojdasb.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-a78bfa?style=for-the-badge&logo=vercel&logoColor=white)](https://manojdasb.github.io)
 [![Profile Views](https://komarev.com/ghpvc/?username=manojdasb&color=a78bfa&style=for-the-badge&label=Profile+Views)](https://github.com/manojdasb)
 
 </div>
